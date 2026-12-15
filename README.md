@@ -6,11 +6,14 @@ I made this small choose-your-own-adventure game in Python for the MLH challenge
 
 You need Python 3. There is nothing else to install.
 
-    python game.py
+```bash
+python game.py
+```
 
 Type the number of your choice and press Enter. If you type something else, the game asks again.
 
 ## Files
 
-- game.py: the game
-- README.md: this file
+- `game.py`: the game
+- `README.md`: this file
+- `LICENSE`: MIT

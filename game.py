@@ -1,10 +1,17 @@
+import sys
+
+
 def choose(prompt, options):
     """Return one of the listed choices, prompting again for invalid input."""
     while True:
         print(prompt)
         for key, description in options.items():
             print(f"  {key}. {description}")
-        answer = input("> ").strip()
+        try:
+            answer = input("> ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nThanks for playing. See you next time!")
+            sys.exit(0)
         if answer in options:
             return answer
         print(f"Please enter one of: {', '.join(options)}.")
